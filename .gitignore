@@ -63,3 +63,10 @@ android/local.properties
 vendor/bundle/
 .bundle/
 Gemfile.lock
+
+dist/
+_site/
+__pycache__/
+*.pyc
+xcuserdata/
+.env

@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/fresh",
+  "branch": "main",
+  "title": "Fresh",
+  "description": "React Native and TypeScript starter app for iOS and Android, with tests and a project health check.",
+  "accent": "#0c8599",
+  "app": null
+}
